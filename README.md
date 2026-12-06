@@ -1,13 +1,8 @@
-# Привет, я Рамзан 👋
+# Привет, я coderov 👋
 
-Основатель **[Codera Development](https://github.com/Codera-Development)** — разрабатываем сайты, веб-приложения, ботов и софт для бизнеса.
+Сооснователь **[Codera Development](https://github.com/Codera-Development)** — разрабатываем сайты, веб-приложения, ботов и софт для бизнеса.
 
 🌐 **[codera-studio.dev](https://codera-studio.dev)**
-
-### 🚀 Чем занимаюсь
-- 🛡️ **Rodina Guard** — веб-панель для управления командой модерации
-- 🌍 Сайты и веб-приложения под ключ
-- 🤖 Боты для **Discord**, **VK** и **Telegram**
 
 ### 🛠 Стек
 
