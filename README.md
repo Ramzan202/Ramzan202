@@ -17,7 +17,7 @@
   </picture>
 </p>
 
-Most of my work is TypeScript on the backend and frontend, Go and Python for services, Rust when it needs to be fast, and Swift and Kotlin for mobile.
+Most of my work is TypeScript on the backend and frontend, Python for services, Rust when it needs to be fast, and Swift and Kotlin for mobile.
 
 ### Where I work
 
@@ -33,24 +33,22 @@ A high-load moderation platform for the Discord servers and VK chats of Arizona 
   <tr>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="44" height="44" alt=""><br><sub>TypeScript</sub></td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="44" height="44" alt=""><br><sub>JavaScript</sub></td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=go&theme=dark" width="44" height="44" alt=""><br><sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Go&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub></td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=py&theme=dark" width="44" height="44" alt=""><br><sub>&nbsp;&nbsp;&nbsp;Python&nbsp;&nbsp;&nbsp;</sub></td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=rust&theme=dark" width="44" height="44" alt=""><br><sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Rust&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub></td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=cs&theme=dark" width="44" height="44" alt=""><br><sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;C#&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub></td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=java&theme=dark" width="44" height="44" alt=""><br><sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Java&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub></td>
-  </tr>
-  <tr>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=kotlin&theme=dark" width="44" height="44" alt=""><br><sub>&nbsp;&nbsp;&nbsp;Kotlin&nbsp;&nbsp;&nbsp;</sub></td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=swift&theme=dark" width="44" height="44" alt=""><br><sub>&nbsp;&nbsp;&nbsp;&nbsp;Swift&nbsp;&nbsp;&nbsp;&nbsp;</sub></td>
+  </tr>
+  <tr>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="44" height="44" alt=""><br><sub>Node.js</sub></td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=nestjs&theme=dark" width="44" height="44" alt=""><br><sub>&nbsp;&nbsp;&nbsp;NestJS&nbsp;&nbsp;&nbsp;</sub></td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="44" height="44" alt=""><br><sub>&nbsp;&nbsp;&nbsp;React&nbsp;&nbsp;&nbsp;</sub></td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=vue&theme=dark" width="44" height="44" alt=""><br><sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Vue&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</sub></td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="44" height="44" alt=""><br><sub>PostgreSQL</sub></td>
-  </tr>
-  <tr>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="44" height="44" alt=""><br><sub>MongoDB</sub></td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="44" height="44" alt=""><br><sub>&nbsp;&nbsp;&nbsp;MySQL&nbsp;&nbsp;&nbsp;</sub></td>
+  </tr>
+  <tr>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=redis&theme=dark" width="44" height="44" alt=""><br><sub>&nbsp;&nbsp;&nbsp;Redis&nbsp;&nbsp;&nbsp;</sub></td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="44" height="44" alt=""><br><sub>&nbsp;&nbsp;&nbsp;Docker&nbsp;&nbsp;&nbsp;</sub></td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=nginx&theme=dark" width="44" height="44" alt=""><br><sub>&nbsp;&nbsp;&nbsp;Nginx&nbsp;&nbsp;&nbsp;</sub></td>
