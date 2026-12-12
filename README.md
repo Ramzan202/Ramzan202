@@ -65,7 +65,6 @@ Also: Git, discord.js, vk-io, Telegram Bot API, alt:V, VPS / VDS.
 | --- | --- | --- |
 | **FunPay Launcher** | Sales automation app for FunPay sellers: Windows app, cloud version and a website with a personal account | Rust, Tauri, React, Fastify, MongoDB |
 | **Rodina Guard** | Moderation web panel, action logs and Discord and VK bots for a community of 50,000+ people | NestJS, Vue, Fastify, MongoDB |
-| **Mirage RP** | GTA V role-play server on alt:V: gamemode, launcher, website, plus a Telegram bot and mini app for video creators | TypeScript, alt:V, React, PostgreSQL |
 
 ### Contributions
 
