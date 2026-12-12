@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img">
+<title>coderov, full-stack developer</title>
+<defs>
+<linearGradient id="fade" x1="0" x2="1" y1="0" y2="0">
+<stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="320" fill="#ffffff"/>
+<rect x="660" width="540" height="320" fill="#f2f2f2"/>
+<g fill="#67c793"><rect x="905" y="50" width="44" height="44"/><rect x="1081" y="50" width="44" height="44"/><rect x="905" y="94" width="44" height="44"/><rect x="949" y="94" width="44" height="44"/><rect x="993" y="94" width="44" height="44"/><rect x="1037" y="94" width="44" height="44"/><rect x="1081" y="94" width="44" height="44"/><rect x="949" y="138" width="44" height="44"/><rect x="1037" y="138" width="44" height="44"/><rect x="905" y="182" width="44" height="44"/><rect x="1081" y="182" width="44" height="44"/><rect x="905" y="226" width="44" height="44"/><rect x="993" y="226" width="44" height="44"/><rect x="1081" y="226" width="44" height="44"/></g>
+<rect x="660" width="200" height="320" fill="url(#fade)"/>
+<text x="72" y="168" fill="#0b0b0d" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="104" font-weight="800" letter-spacing="-3">coderov</text>
+<text x="74" y="222" fill="#6e6e73" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="34" font-weight="400">full-stack developer · Co-Founder of Codera</text>
+</svg>
